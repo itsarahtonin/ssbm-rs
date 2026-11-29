@@ -7,11 +7,8 @@ Read [README.md](README.md), [architecture](docs/architecture.md), [roadmap](doc
 This repository preserves the faithful port and research tools. An idiomatic refactor with modern features belongs in a separate follow-on repository. Distinguish implementation, measured results, and planned verification.
 
 - Never commit disc images, extracted assets, captures, replays, or cards. Keep them under ignored `local/` or outside the checkout.
-- Choose a base deliberately and use a dedicated branch/worktree. Preserve work in a local commit before handing it back.
-- Local implementation authorization does not authorize pushes, PRs, publication, settings, or history rewrites. Obtain explicit scoped authorization for those actions.
-- Do not add assistant authorship or co-author trailers.
-- Use conventional type-prefixed branches and concrete commit subjects with a capitalized first word. Include a short body.
-- Match nearby conventions, keep new code comments concise, and do not hard-wrap Markdown prose.
+- Use conventional type-prefixed branches and commit subjects (`type: Capitalized concrete change` plus a brief body), with no assistant co-author trailers.
+- Match nearby code conventions and keep Markdown prose unwrapped (one source line per paragraph or bullet).
 - Fix generators rather than editing generated files. Format only changed files.
 
 ## Verification
